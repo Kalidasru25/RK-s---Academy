@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { CheckCircle2, AlertCircle, MessageCircle, ShieldCheck, Send } from 'lucide-react'
 
-const WHATSAPP_NUMBER = '919947734297'
+const WHATSAPP_NUMBER = '919947734287'
 
 const initialForm = {
   studentName: '',

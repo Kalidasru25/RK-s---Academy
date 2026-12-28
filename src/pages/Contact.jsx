@@ -3,9 +3,9 @@ import { Link } from 'react-router-dom'
 
 const ACADEMY_CONTACT = {
   location: 'Changankulangara, Kerala, India',
-  phoneDisplay: '+91 99477 34297',
-  phoneHref: 'tel:+919947734297',
-  whatsappNumber: '919947734297',
+  phoneDisplay: '+91 99477 34287',
+  phoneHref: 'tel:+919947734287',
+  whatsappNumber: '919947734287',
   hours: 'Call or WhatsApp to confirm class & enquiry timings'
 }
 
